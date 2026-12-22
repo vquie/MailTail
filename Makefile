@@ -16,7 +16,7 @@ GO_CACHE := $(CURDIR)/.cache/go-build
 GO_MOD_CACHE := $(CURDIR)/.cache/gomod
 GO_ENV := GOCACHE=$(GO_CACHE) GOMODCACHE=$(GO_MOD_CACHE)
 # renovate: datasource=docker depName=node versioning=docker
-NODE_BUILD_IMAGE ?= node:24-alpine@sha256:deb5d6677935319519001805859a80efb24b45a7e9e291f574809f3b938eba6f
+NODE_BUILD_IMAGE ?= node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
 
 # Runtime
 HTTP_ADDR ?= :8080
